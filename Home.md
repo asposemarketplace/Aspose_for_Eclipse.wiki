@@ -2,11 +2,12 @@
 
 Aspose for Eclipse allows developers to create an Aspose project through a wizard. The wizard enables the developers to select and download the latest Aspose libraries and samples of their choice.
 
-## Important Links
+## Recommended Links
 
 *   [Aspose Project Wizard at Eclipse Marketplace](http://marketplace.eclipse.org/content/aspose-project-wizard)
 *   [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
 *   [Aspose Eclipse Plugin](http://www.aspose.com/blogs/aspose-business/news-release/archive/2013/03/02/announcing-aspose-eclipse-plugin-released.html)
+*   [Video tutorial showing Aspose Project Wizard v1.1 for Eclipse IDE](https://www.youtube.com/watch?v=FKLqdKU-Z_0)
 
  ![](http://i.imgur.com/Ibw5qcQ.png)
 
